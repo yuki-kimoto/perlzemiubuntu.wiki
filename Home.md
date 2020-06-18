@@ -3,5 +3,6 @@
 [[環境構築手順書|20200618102400]]
 
 <table>
-  <tr><td>foo<td></tr>
+  <tr><th>foo</th><th>foo</th></tr>
+  <tr><td>bar</td><td>foo<td></tr>
 </table>
